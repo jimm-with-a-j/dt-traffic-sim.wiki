@@ -10,5 +10,9 @@ Say the requests we'd like to test are:
 * https://blog.example.com/
 * https://example.com/admin
 
-First we need to to configure these requests in our YAML config file:
+First we need to these request to the config file we'll be using:
+
+[[walkthrough-yaml.PNG|yaml]]
+
+
 
