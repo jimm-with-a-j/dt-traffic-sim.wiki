@@ -10,7 +10,7 @@ Say the requests we'd like to test are:
 * https://blog.example.com/
 * https://example.com/admin
 
-First we need to these request to the config file we'll be using:
+First we need to add these requests to the config file we'll be using:
 
 [[walkthrough-yaml.PNG|yaml]]
 
